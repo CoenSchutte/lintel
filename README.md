@@ -6,7 +6,7 @@ Needs a Mac with a notch, Apple silicon and macOS 15 or later.
 
 ## Install
 
-Download the zip from the [latest release](https://github.com/CoenSchutte/lintel-releases/releases/latest), open it, and move Lintel to your Applications folder. On its first launch it asks for your license key. It lives in the menu bar and updates itself.
+Download the zip from the [latest release](https://github.com/CoenSchutte/lintel/releases/latest), open it, and move Lintel to your Applications folder. On its first launch it asks for your license key. It lives in the menu bar and updates itself.
 
 The volume and brightness bars and other apps' notifications need Accessibility, which the welcome window asks for. Everything else works without it.
 
